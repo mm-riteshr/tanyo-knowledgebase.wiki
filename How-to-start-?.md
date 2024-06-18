@@ -5,6 +5,8 @@ Steps
 3. Fill Organisation Details
 4. Create Masters
 5. Add Products
-   1. Cost Sheet
-   2. Workflow
 6. Add Salesman
+7. Add Customers
+8. Create Quotations
+9. Approve and Manufacture
+10. Deliver Products
