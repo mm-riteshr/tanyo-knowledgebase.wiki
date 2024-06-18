@@ -2,7 +2,7 @@ Steps
 
 1. Register/Sign-up
 2. Login
-3. Fill Organisation Details
+3. Basic Configurations
 4. Create Masters
 5. Add Products
 6. Add Salesman
